@@ -1,0 +1,357 @@
+.welcomeHead,
+.pickList button,
+.pinned,
+.opsIntro,
+.opsPage header .head,
+.opsStats button,
+.importFile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.welcomeHead,
+.pickList button[aria-pressed="true"] > svg {
+  color: var(--blue);
+}
+.welcomeHead h2 {
+  color: #132c58;
+}
+.pickList {
+  display: grid;
+  gap: 10px;
+  margin: 20px 0;
+}
+.pickList button {
+  padding: 12px 16px;
+  border-radius: 12px;
+  justify-content: flex-start;
+  border: 1px solid var(--border);
+  text-align: left;
+  white-space: normal;
+}
+.pickList button small,
+.reference small {
+  display: block;
+}
+.pickList button[aria-pressed="true"] {
+  background: #f0f6ff;
+  border-color: #8db4ff;
+}
+.pickList button > svg {
+  margin-left: auto;
+  color: #c2cbda;
+}
+.fill {
+  width: 100%;
+}
+.reference {
+  background: #f6f9ff;
+  padding: 20px;
+  margin: 20px 0;
+  border-radius: 15px;
+}
+.reference b {
+  font-size: 19px;
+  color: #193a71;
+}
+.reference .primary {
+  margin-bottom: 10px;
+}
+.initial {
+  border-radius: 50%;
+  width: 26px;
+  height: 26px;
+  background: #fde6ee;
+  color: #b4346e;
+  display: grid;
+  place-items: center;
+}
+.doctorHome {
+  padding: 20px 24px;
+  margin-bottom: 18px;
+}
+.doctorHome .workTitle {
+  margin-bottom: 14px;
+}
+.doctorHome details {
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+  margin-top: 12px;
+}
+.doctorHome summary {
+  cursor: pointer;
+  color: #486387;
+}
+.doctorHome p {
+  margin: 10px 0;
+}
+.importFile,
+.pinned button {
+  border: 1px solid #dbe6f6;
+  border-radius: 10px;
+  background: #fff;
+  padding: 8px 14px;
+  color: #2450aa;
+  cursor: pointer;
+}
+.pinned button {
+  border: 0;
+  background: #eef5ff;
+}
+.pinned {
+  flex-wrap: wrap;
+}
+.opsPage .container {
+  max-width: 1050px;
+}
+.opsPage .head b {
+  font-size: 21px;
+}
+.opsPage .head span {
+  border-left: 1px solid #cbd4e2;
+  padding-left: 14px;
+  color: #647491;
+}
+.opsPage .head small {
+  margin-left: auto;
+  color: var(--blue);
+}
+.opsIntro {
+  margin: 38px auto 26px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.opsIntro h1 {
+  font-size: 30px;
+}
+.opsIntro p,
+.opsLogin p,
+.opsNote,
+.reviewBox p {
+  color: #627390;
+  margin: 8px 0 12px;
+}
+.opsStats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 24px;
+}
+.opsStats button {
+  padding: 22px;
+  justify-content: flex-start;
+  color: #56708d;
+}
+.opsStats b {
+  margin-left: auto;
+  font-size: 24px;
+  color: #162e56;
+}
+.opsStats button[aria-pressed="true"] {
+  background: #2564f4;
+  color: white;
+}
+.opsStats button[aria-pressed="true"] b {
+  color: white;
+}
+.opsList {
+  padding: 26px;
+  margin: 20px 0;
+}
+.opsList h2 {
+  margin-bottom: 15px;
+}
+.opsLogin {
+  width: min(90%, 420px);
+  padding: 28px;
+  margin: 80px auto;
+  display: grid;
+  gap: 12px;
+}
+.opsNote {
+  font-size: 13px;
+}
+@media (max-width: 770px) {
+  .opsStats {
+    gap: 8px;
+  }
+  .opsStats button {
+    flex-direction: column;
+    gap: 3px;
+    font-size: 12px;
+    padding: 12px 2px;
+    white-space: normal;
+  }
+  .opsStats b {
+    margin: auto;
+  }
+  .opsIntro {
+    margin-top: 26px;
+  }
+  .opsPage .head {
+    height: 65px;
+    padding: 0;
+    gap: 7px;
+  }
+  .opsPage .head b {
+    font-size: 16px;
+  }
+  .opsPage .head span {
+    padding-left: 8px;
+    font-size: 13px;
+  }
+  .opsList,
+  .doctorHome {
+    padding: 15px;
+  }
+  .opsPage .head small {
+    font-size: 11px;
+  }
+  .doctorHome .workTitle {
+    gap: 8px;
+  }
+  .opsPage .reviewActions {
+    justify-content: space-between;
+  }
+}
+.reference {
+  background: white;
+  border: 1px solid #e1ebf4;
+  padding: 16px;
+}
+.researchHero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(115deg, #cdeeff, #effcfc 68%, #fff1df);
+  border-radius: 14px;
+  padding: 20px 22px;
+  color: #17384d;
+}
+.researchHero small {
+  font: 600 10px Arial;
+  letter-spacing: 1.6px;
+  color: #537888;
+}
+.researchHero h3 {
+  font-size: 25px;
+  letter-spacing: 1px;
+  margin: 4px 0;
+}
+.researchHero p {
+  font-size: 13px;
+  margin: 0;
+  color: #46657a;
+}
+.miniFigures {
+  position: relative;
+  width: 145px;
+  height: 85px;
+}
+.miniFigures div {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  background: #ffffffab;
+  border: 2px solid white;
+  box-shadow: 0 6px 13px #4b819e22;
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  transform: rotate(-10deg);
+  color: #1683a8;
+}
+.miniFigures div:nth-child(2) {
+  right: 0;
+  transform: rotate(8deg);
+  color: #735ccb;
+}
+.miniFigures div:nth-child(3) {
+  left: 44px;
+  bottom: 0;
+  color: #c08630;
+}
+.featureGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 15px;
+}
+.featureGrid button {
+  flex-direction: column;
+  border: 1px solid #e3e9f2;
+  border-radius: 10px;
+  padding: 12px 3px;
+  gap: 3px;
+}
+.featureGrid b {
+  font-size: 14px;
+  color: inherit;
+}
+.featureGrid button[aria-pressed="true"] {
+  background: #ebf6ff;
+  border-color: #70baff;
+  color: #1269c4;
+}
+.featureGrid small {
+  font-size: 12px;
+  color: #437b72;
+}
+.featureGrid button:last-child small {
+  color: #846e9f;
+}
+.featureNote {
+  font-size: 14px;
+  min-height: 44px;
+}
+.byline,
+.refButtons {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.byline {
+  border-top: 1px solid var(--border);
+  padding-top: 14px;
+}
+.byline .initial {
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+}
+.byline b {
+  font-size: 15px;
+}
+.refButtons {
+  margin: 16px 0;
+  gap: 20px;
+}
+.refButtons .primary {
+  margin-bottom: 0;
+}
+@media (max-width: 600px) {
+  .miniFigures {
+    display: none;
+  }
+  .researchHero {
+    padding: 16px;
+  }
+  .researchHero h3 {
+    font-size: 21px;
+  }
+  .reference {
+    padding: 10px;
+  }
+  .featureGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .featureGrid button {
+    padding: 9px 4px;
+  }
+  .refButtons {
+    gap: 12px;
+  }
+  .refButtons .primary {
+    padding: 0 11px;
+  }
+}

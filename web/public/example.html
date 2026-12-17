@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>教学计时器</title>
+<style>
+ body{font:16px system-ui;color:#1c355e;text-align:center;margin:1rem}
+ output{display:block;font:bold 3rem monospace;margin:1.5rem;color:#2564f4}
+ button{border:none;background:#2564f4;color:white;border-radius:8px;padding:.7rem 1.2rem;cursor:pointer}
+ button+button{background:#eef3ff;color:#2564f4}
+</style>
+<h2>病例教学 · 一分钟发言</h2>
+<p>课堂交流计时，无需录入病例信息</p>
+<output id="timer">60 s</output>
+<button id="toggle">开始</button>
+<button id="reset">重置</button>
+<script>
+let remaining=60000, until=0, task
+const toggle=document.querySelector('#toggle'), timer=document.querySelector('#timer')
+function pause(){
+ clearInterval(task)
+ task=null
+ toggle.textContent=remaining<=0?'再来一次':remaining===60000?'开始':'继续'
+}
+function tick(){
+ remaining=Math.max(0,until-Date.now())
+ timer.textContent=remaining?Math.ceil(remaining/1000)+' s':'时间到'
+ if(!remaining)pause()
+}
+toggle.onclick=()=>{
+ if(task){tick();pause();return}
+ until=Date.now()+(remaining||60000)
+ toggle.textContent='暂停'
+ task=setInterval(tick,100)
+ tick()
+}
+document.querySelector('#reset').onclick=()=>{
+ remaining=60000
+ pause()
+ timer.textContent='60 s'
+}
+</script>
+</html>
